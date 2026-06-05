@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.bella.meeting-reminder</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>__BELLA_DIR__/bella_reminder.py</string>
+    </array>
+
+    <!-- Run on login and then every 60 seconds, forever. -->
+    <key>RunAtLoad</key>
+    <true/>
+    <key>StartInterval</key>
+    <integer>60</integer>
+
+    <key>WorkingDirectory</key>
+    <string>__BELLA_DIR__</string>
+
+    <key>StandardOutPath</key>
+    <string>__BELLA_DIR__/logs/bella.log</string>
+    <key>StandardErrorPath</key>
+    <string>__BELLA_DIR__/logs/bella.err.log</string>
+
+    <key>ProcessType</key>
+    <string>Background</string>
+</dict>
+</plist>

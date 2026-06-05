@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="430" viewBox="0 0 1240 430" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#7c5cff"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#7c5cff"/>
+    </marker>
+    <style>
+      .box{fill:#161b22;stroke:url(#accent);stroke-width:2;rx:14;}
+      .t{fill:#e6edf3;font-size:17px;font-weight:600;}
+      .s{fill:#8b949e;font-size:13px;}
+      .lbl{fill:#2dd4bf;font-size:12px;font-weight:600;}
+      .ln{stroke:#7c5cff;stroke-width:2.5;}
+    </style>
+  </defs>
+
+  <rect width="1240" height="430" fill="#0d1117"/>
+  <text x="40" y="56" fill="#e6edf3" font-size="26" font-weight="700">How Bella works</text>
+  <text x="40" y="82" class="s" font-size="14">native, local, always-on — no cloud, no API keys</text>
+
+  <!-- nodes -->
+  <g>
+    <rect class="box" x="40"  y="150" width="190" height="92" rx="14"/>
+    <text class="t" x="135" y="190" text-anchor="middle">Google Calendar</text>
+    <text class="s" x="135" y="214" text-anchor="middle">your meetings</text>
+
+    <rect class="box" x="295" y="150" width="190" height="92" rx="14"/>
+    <text class="t" x="390" y="184" text-anchor="middle">macOS Calendar</text>
+    <text class="s" x="390" y="208" text-anchor="middle">EventKit store</text>
+
+    <rect class="box" x="550" y="150" width="190" height="92" rx="14"/>
+    <text class="t" x="645" y="184" text-anchor="middle">bella-reader</text>
+    <text class="s" x="645" y="208" text-anchor="middle">Swift · EventKit</text>
+
+    <rect class="box" x="805" y="150" width="190" height="92" rx="14"/>
+    <text class="t" x="900" y="184" text-anchor="middle">bella_reminder.py</text>
+    <text class="s" x="900" y="208" text-anchor="middle">dedupe + fire once</text>
+
+    <rect class="box" x="1060" y="150" width="150" height="92" rx="14"/>
+    <text class="t" x="1135" y="184" text-anchor="middle">🔔 Notify</text>
+    <text class="s" x="1135" y="208" text-anchor="middle">banner + chime</text>
+  </g>
+
+  <!-- arrows -->
+  <g>
+    <line class="ln" x1="230" y1="196" x2="288" y2="196" marker-end="url(#arrow)"/>
+    <text class="lbl" x="259" y="186" text-anchor="middle">sync</text>
+
+    <line class="ln" x1="485" y1="196" x2="543" y2="196" marker-end="url(#arrow)"/>
+    <text class="lbl" x="514" y="186" text-anchor="middle">read</text>
+
+    <line class="ln" x1="740" y1="196" x2="798" y2="196" marker-end="url(#arrow)"/>
+    <text class="lbl" x="769" y="186" text-anchor="middle">JSON</text>
+
+    <line class="ln" x1="995" y1="196" x2="1053" y2="196" marker-end="url(#arrow)"/>
+    <text class="lbl" x="1024" y="186" text-anchor="middle">10 min out</text>
+  </g>
+
+  <!-- launchd bar -->
+  <rect x="550" y="300" width="445" height="64" rx="12" fill="#11161d" stroke="#30363d" stroke-width="1.5"/>
+  <text x="772" y="330" text-anchor="middle" fill="#e6edf3" font-size="15" font-weight="600">launchd background agent</text>
+  <text x="772" y="352" text-anchor="middle" class="s">runs the check every 60s · on login · survives reboots</text>
+  <line class="ln" x1="645" y1="242" x2="645" y2="300" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+  <line class="ln" x1="900" y1="242" x2="900" y2="300" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+</svg>

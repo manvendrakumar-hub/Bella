@@ -1,0 +1,11 @@
+# Compiled native reader (rebuilt by install.sh / setup.command)
+bin/
+*.o
+*.dSYM/
+
+# Runtime artifacts (created on the machine where Bella runs)
+logs/
+state/
+
+# macOS
+.DS_Store
